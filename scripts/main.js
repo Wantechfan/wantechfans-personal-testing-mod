@@ -155,7 +155,7 @@ Events.on(ClientLoadEvent, () => {
         soundManager.ambientMusic = Seq.with();
         soundManager.darkMusic = Seq.with();
         soundManager.darkMusic.addAll(darkMusic1, darkMusic2, darkMusic3, darkMusic4);
-        soundManager.ambientMusic.addAll(ambientMusic1, ambientMusic2, ambientMusic3, ambientMusic4, ambientMusic5, ambientMusic6, ambientMusic7, ambientMusic8, ambientMusic9);
+        soundManager.ambientMusic.addAll(ambientMusic1, ambientMusic2, ambientMusic3, ambientMusic4, ambientMusic5, ambientMusic6, ambientMusic7, ambientMusic8, ambientMusic9, ambientMusic10, ambientMusic11);
         soundManager.bossMusic.add(bossMusic);
     }
 
