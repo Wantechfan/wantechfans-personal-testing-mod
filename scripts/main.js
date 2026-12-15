@@ -16,6 +16,7 @@ const ambientMusic8 = Vars.tree.loadMusic("symphony5")
 const ambientMusic9 = Vars.tree.loadMusic("preludeGMinor")
 const ambientMusic10 = Vars.tree.loadMusic("pianoConcerto2-1")
 const ambientMusic11 = Vars.tree.loadMusic("pianoConcerto2-2")
+const ambientMusic12 = Vars.tree.loadMusic("appassionata3")
 const bossMusic = Vars.tree.loadMusic("raceTheSun")
 
 // Komposers
@@ -57,13 +58,14 @@ musics.put("dreitonPiano", new MusicInfo("Dreiton Piano", c418));
 musics.put("moonlightSonata2", new MusicInfo("Moonlight Sonata 2nd mvt", bee));
 musics.put("moonlightSonata3Marimba", new MusicInfo("Moonlight Sonata 3rd mvt (Marimba)", bee));
 musics.put("clairDeLune", new MusicInfo("Clair de Lune", deb));
-musics.put("hammerklavier", new MusicInfo("Hammerklavier", bee));
+musics.put("hammerklavier", new MusicInfo("Hammerklavier Sonata 1st mvt", bee));
 musics.put("nocturne-9-2", new MusicInfo("Nocturne Op. 9 No. 2", cho));
 musics.put("laCampanella", new MusicInfo("La Campanella", liz));
 musics.put("symphony5", new MusicInfo("Symphony No. 5", bee));
 musics.put("preludeGMinor", new MusicInfo("Prelude in G Minor", rac));
 musics.put("pianoConcerto2-1", new MusicInfo("Piano Concerto no 2 1st mvt", rac));
 musics.put("pianoConcerto2-2", new MusicInfo("Piano Concerto no 2 2nd mvt", rac));
+musics.put("appassionata3", new MusicInfo("Appassionata Sonata 3rd mvt", bee));
 musics.put("raceTheSun", new MusicInfo("Race The Sun", sb));
 
 var currentMusField = null;
@@ -155,7 +157,7 @@ Events.on(ClientLoadEvent, () => {
         soundManager.ambientMusic = Seq.with();
         soundManager.darkMusic = Seq.with();
         soundManager.darkMusic.addAll(darkMusic1, darkMusic2, darkMusic3, darkMusic4);
-        soundManager.ambientMusic.addAll(ambientMusic1, ambientMusic2, ambientMusic3, ambientMusic4, ambientMusic5, ambientMusic6, ambientMusic7, ambientMusic8, ambientMusic9, ambientMusic10, ambientMusic11);
+        soundManager.ambientMusic.addAll(ambientMusic1, ambientMusic2, ambientMusic3, ambientMusic4, ambientMusic5, ambientMusic6, ambientMusic7, ambientMusic8, ambientMusic9, ambientMusic10, ambientMusic11, ambientMusic12);
         soundManager.bossMusic.add(bossMusic);
     }
 
