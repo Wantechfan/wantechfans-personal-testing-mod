@@ -5,6 +5,8 @@ const darkMusic1 = Vars.tree.loadMusic("moonlightSonata3")
 const darkMusic2 = Vars.tree.loadMusic("moonlightSonata1")
 const darkMusic3 = Vars.tree.loadMusic("winterWind")
 const darkMusic4 = Vars.tree.loadMusic("torrent")
+const darkMusic5 = Vars.tree.loadMusic("pianoConcerto2-1")
+const darkMusic6 = Vars.tree.loadMusic("appassionata3")
 const ambientMusic1 = Vars.tree.loadMusic("dreitonPiano")
 const ambientMusic2 = Vars.tree.loadMusic("moonlightSonata2")
 const ambientMusic3 = Vars.tree.loadMusic("moonlightSonata3Marimba")
@@ -14,9 +16,7 @@ const ambientMusic6 = Vars.tree.loadMusic("nocturne-9-2")
 const ambientMusic7 = Vars.tree.loadMusic("laCampanella")
 const ambientMusic8 = Vars.tree.loadMusic("symphony5")
 const ambientMusic9 = Vars.tree.loadMusic("preludeGMinor")
-const ambientMusic10 = Vars.tree.loadMusic("pianoConcerto2-1")
-const ambientMusic11 = Vars.tree.loadMusic("pianoConcerto2-2")
-const ambientMusic12 = Vars.tree.loadMusic("appassionata3")
+const ambientMusic10 = Vars.tree.loadMusic("pianoConcerto2-2")
 const bossMusic = Vars.tree.loadMusic("raceTheSun")
 
 // Komposers
@@ -156,8 +156,8 @@ Events.on(ClientLoadEvent, () => {
     if (Core.settings.getBool("epicMusics", false)) {
         soundManager.ambientMusic = Seq.with();
         soundManager.darkMusic = Seq.with();
-        soundManager.darkMusic.addAll(darkMusic1, darkMusic2, darkMusic3, darkMusic4);
-        soundManager.ambientMusic.addAll(ambientMusic1, ambientMusic2, ambientMusic3, ambientMusic4, ambientMusic5, ambientMusic6, ambientMusic7, ambientMusic8, ambientMusic9, ambientMusic10, ambientMusic11, ambientMusic12);
+        soundManager.darkMusic.addAll(darkMusic1, darkMusic2, darkMusic3, darkMusic4, darkMusic5, darkMusic6);
+        soundManager.ambientMusic.addAll(ambientMusic1, ambientMusic2, ambientMusic3, ambientMusic4, ambientMusic5, ambientMusic6, ambientMusic7, ambientMusic8, ambientMusic9, ambientMusic10);
         soundManager.bossMusic.add(bossMusic);
     }
 
